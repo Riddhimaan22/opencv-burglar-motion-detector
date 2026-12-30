@@ -1,0 +1,15 @@
+# Ignore video files (large / third-party clips)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
